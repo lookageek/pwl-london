@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package com.kafka.demo;
+
+option java_package = "com.kafka.demo.proto";
+option java_outer_classname = "SensorProto";
+
+message SensorReading {
+  int64 timestamp = 1;
+  double value = 2;
+  string unit = 3;
+}
